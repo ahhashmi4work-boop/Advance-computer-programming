@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="box">
+<h2>All Accounts</h2>
+
+<table border="1" width="100%" style="border-collapse:collapse;">
+<tr>
+  <th>Name</th>
+  <th>Account No</th>
+  <th>Balance</th>
+</tr>
+
+{% for u in users %}
+<tr>
+  <td>{{u[1]}}</td>
+  <td>{{u[5]}}</td>
+  <td>Rs {{u[4]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/admin" class="btn">Back</a>
+
+</div>
+
+{% endblock %}

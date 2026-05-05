@@ -1,0 +1,91 @@
+body {
+  margin:0;
+  font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  background:#1b5e20;
+  color:white;
+}
+
+.navbar a {
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+/* SPLIT */
+.split {
+  display:flex;
+  height:90vh;
+}
+
+.left, .right {
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.left {
+  background:#2e7d32;
+  color:white;
+  flex-direction:column;
+}
+
+.right {
+  background:#f4f4f4;
+}
+
+/* BOX */
+.box {
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  width:320px;
+  text-align:center;
+  margin:auto;
+}
+
+/* INPUT */
+input, textarea {
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+}
+
+/* BUTTON STYLE 🔥 */
+button, .btn {
+  display:block;
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  background:#2e7d32;
+  color:white;
+  border:none;
+  border-radius:5px;
+  text-decoration:none;
+  text-align:center;
+  cursor:pointer;
+}
+
+button:hover, .btn:hover {
+  background:#1b5e20;
+}
+
+/* FOOTER */
+.footer {
+  text-align:center;
+  padding:15px;
+  background:#1b5e20;
+  color:white;
+}
+
+.icons span {
+  margin:5px;
+  font-size:20px;
+}

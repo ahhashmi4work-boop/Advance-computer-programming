@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="box">
+<h2>User Feedback</h2>
+
+<ul>
+{% for f in data %}
+<li>{{f[1]}} : {{f[2]}}</li>
+{% endfor %}
+</ul>
+
+<a href="/admin" class="btn">Back</a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="box">
+<h2>Transactions</h2>
+
+<table border="1" width="100%" style="border-collapse:collapse;">
+<tr>
+  <th>User ID</th>
+  <th>Type</th>
+  <th>Amount</th>
+</tr>
+
+{% for t in data %}
+<tr>
+  <td>{{t[1]}}</td>
+  <td>{{t[2]}}</td>
+  <td>Rs {{t[3]}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/admin" class="btn">Back</a>
+
+</div>
+
+{% endblock %}

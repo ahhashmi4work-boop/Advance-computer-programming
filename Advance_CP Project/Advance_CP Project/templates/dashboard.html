@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="box">
+
+<h2>{{user[1]}}</h2>
+<p>Account: {{user[5]}}</p>
+<p><b>Balance:</b> Rs {{user[4]}}</p>
+
+{% if session.get("admin") %}
+<a href="/admin" class="btn">Admin Panel</a>
+{% endif %}
+
+<form method="POST" action="/deposit">
+<input name="amount" placeholder="Deposit">
+<button>Deposit</button>
+</form>
+
+<form method="POST" action="/withdraw">
+<input name="amount" placeholder="Withdraw">
+<button>Withdraw</button>
+</form>
+
+<a href="/transfer" class="btn">Transfer Money</a>
+<a href="/contact" class="btn">Feedback</a>
+
+<a href="/logout" class="btn logout-btn">Logout</a>
+
+</div>
+
+{% endblock %}

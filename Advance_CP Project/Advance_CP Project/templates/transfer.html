@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="box">
+<h2>Transfer Money</h2>
+
+<form method="POST">
+
+<select name="bank">
+  <option>HBL</option>
+  <option>UBL</option>
+  <option>MCB</option>
+  <option>Allied Bank</option>
+</select>
+
+<!-- 🔥 LIMIT FIX -->
+<input name="account" maxlength="5" placeholder="5 digit account number" required>
+
+<input name="amount" placeholder="Amount" required>
+
+<button>Send Money</button>
+
+</form>
+
+<a href="/dashboard" class="btn">Back</a>
+
+</div>
+
+{% endblock %}

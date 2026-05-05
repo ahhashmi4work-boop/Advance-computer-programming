@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="split">
+
+<div class="left">
+<h1>SmartBank</h1>
+<p>Secure Digital Banking System</p>
+</div>
+
+<div class="right">
+<div class="box">
+
+<h2>Login</h2>
+
+<form method="POST">
+<input name="email" placeholder="Email" required>
+<input type="password" name="password" placeholder="Password" required>
+<button>Login</button>
+</form>
+
+<p>Don't have account? <a href="/signup">Signup</a></p>
+
+</div>
+</div>
+
+</div>
+
+{% endblock %}
